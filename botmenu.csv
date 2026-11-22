@@ -23,12 +23,10 @@ S2,1,Сет «Мишка греется» 1500 г ,"На 3-4 персоны:   �
 S3,1,Сет «Южная берлога» 2800 г,"На 5-6 персон:   Шашлык из свиной шеи - 3 |  Шашлык из баранины – 2 |  Шашлык из куриных крыльев  |  Люля-кебаб -3  |  Шашлык из грибов  |  Картофель по-славянски - 2  |  Овощи на мангале  |  Мишкин соус - 5  |  Мишкин хлеб",,1790000,Combo for 5-6 persons,"Pork Neck Shashlik - 3 | Shashlyk labm - 2 | Chicken wings | Lula Kebab - 3 | Mushrums BBQ | Grilled potatoes - 2 | Grilled vegetables | Home made sauce - 5 | Grilled bread"
 S4,1,Сет «Мишкин пир» 4500 г,"Предзаказ на 7-8 персон:   Шашлык из свиной шеи - 4 |  Шашлык из баранины - 2 |  Шашлык из куриных крыльев - 2 |  Люля-кебаб - 2 |  Шашлык из куриных сердечек - 2 |  Шашлык из грибов - 2 |  Картофель по-славянски - 3 |  Овощи на мангале - 2 |  Мишкин соус - 7 |  Мишкин хлеб",,2490000,"Preorder combo for 7-8 persons, Pork Neck Shashlik - 4 | Shashlyk labm - 2 | Chicken wings - 2 | Lula Kebab - 2 | Chicken hearts - 2 | Mushrums BBQ - 2 | Grilled potatoes - 3 | Grilled vegetables - 2 | Home made sauce - 7 | Grilled bread"
 D9,1,"Квас Бородинский","Освежающий домашний бородинский квас. Натуральный вкус, приготовлен на живом брожении. 0.5л",,60000,"Kvass Borodino","Refreshing homemade Borodino kvass. Natural flavor, made with live fermentation. 0.5l"
+D5,1,Лимонад соленый лимон,"Освежающий газированный напиток с ярким вкусом лимона и лёгкой солоноватой ноткой",,40000,Лимонад соленый лимон,"Refreshing sparkling drink with zesty salted lemon flavor"
+D6,1,Лимонад со вкусом маракуйи,"Освежающий газированный напиток со вкусом маракуйи",,40000,Passion fruit soda,"Refreshing sparkling drink with sweet passion fruit flavor"
+D2,1,Кола без сахара,"Классический вкус Coca-Cola без сахара",,30000,Cola-cola Zero,"Classical Coca-Cola Zero, no sugar added"
 D1,1,Пиво Saigon,,,40000,Saigon beer,
-D2,1,Coca-cola,,,30000,Cola-cola,
 D3,1,Лимонад,Апельсиновый лимонад,,30000,Lemonade,
 D4,1,Холодный чай,Напиток в бутылке из натурального чая улун,,30000,Cold oulun tea,
-D5,1,Кофе черный,,,40000,Black coffee,
-D6,1,Кофе со сгущенкой,,,40000,Sweet milk coffee,
-D7,1,Кофе с солеными сливками,,,40000,Salted cream coffee,
-D8,1,Кофе с яичным кремом,,,45000,Eggs cream coffe,
 X1,1,Приборы,"Нож, вилка, салфетка, зубочистка",,0,Cutlery,
